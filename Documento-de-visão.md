@@ -7,14 +7,23 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 ## 1.3 Visão geral
 O objetivo do software é melhorar o monitoramento da pessoas que estão com a chave pois havia um problema de perdas de chaves que incentivou o inicio do projeto
 # 2. Posição 
-## 2.1 Oportunidade de Negócios 
+## 2.1 Oportunidade de Negócios
+ A forma como se dá o controle e gestão das chaves, principalmente nos laboratórios, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os gerenciamento adequado e a responsabilidade.
+
+Nosso projeto visa solucionar este problema por meio da informatização do sistema de registro das chaves.
 ## 2.2 Instrução do problema
-| O problema seria | a dificuldade no controle das informações quanto à vida acadêmica dos alunos |
+| O problema seria | a falta de gerenciamento das chaves |
 | --- | --- |
 | que afeta | afetam os professores, alunos e servidores |
-| cujo o impacto é | impede a limpeza dos laboratórios e atrasa as aulas |
-| e uma boa solução seria | gerenciamento do controle das chaves(monitorar a troca de monitores e de quem ta com a chave no certo horário e etc...) |
+| cujo o impacto é | impede a limpeza dos labs, impede aulas e gera perda de orçamento pro instituto  |
+| e uma boa solução seria | gerenciamento do controle das chaves e um sistema dinâmico pra gerenciamento geral de cada chave presente no instituto. Sem perdas (gerenciar e monitorar a troca de monitores e de quem está com posse da chave em certo horário e etc...) |
 ## 2.3 instrução do problema
+| Para | o corpo docente e responsáveis |
+| --- | --- |
+| que | necessitam de uma ferramenta para o controle da vida acadêmica dos alunos |
+|  o(a)| Escola X é uma aplicação web | 
+| diferente do | método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos |
+| nosso produto | é um alternativa gratuita e funcional para o problema existente. |
 # 3. descrição da parte interessada e do usuário
 ## 3.1 Resumo da parte interessada
 ## 3.2 principais necessidades da parte interessada 

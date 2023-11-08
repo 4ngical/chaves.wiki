@@ -8,6 +8,6 @@ Este documento possui como finalidade a solução da falta de gerenciamento rela
 
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 
-## 1.3
+## 1.3 Diagrama de caso
 
 ![kkk drawio](https://github.com/4ngical/chaves/assets/144693461/30ed6956-07ba-413b-a159-3bf77f091de3)
